@@ -1,0 +1,73 @@
+.main{
+    margin: 0.5px;
+}
+.h1>img{
+    width: 350px;
+
+}
+.h2{
+    font-size: 25px;
+}
+.dop{
+    font-size: 15px;
+
+}
+.img{
+        border-style: solid;
+        border-color: rgb(72, 72, 72);
+        border-width: 10px;
+        border-radius: 10px;
+        float: right;
+}
+.img>p{
+    text-align: center;
+}
+.img>img{
+    width: 400px;
+}
+.cartinka>img{
+    width: 400px;
+    float: right;
+}
+.title>img{
+
+}
+
+.cartinka{
+    text-align: center;
+}
+.tex{
+    font-size: 30px;
+}
+span{
+    font-weight: bold;
+}
+.gol>img{
+    width: 300px;
+}
+
+.gpt>img{
+    width: 100px;
+
+}
+.gpt{
+    text-align: left;
+}
+.f1{
+    text-align: center;
+    font-size: 40px;
+}
+.float{
+    border-style:ridge ;
+    border-width: 2px;
+    border-radius: 15px;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 10px;
+
+    
+    float: right;
+}
+.gg{
+    float: right;
+}
